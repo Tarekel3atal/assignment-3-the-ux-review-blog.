@@ -1,0 +1,211 @@
+/************************************************    start breakpoints  section    ***********************************************/
+
+/* XSmall screens */
+@media screen and (max-width:640px){
+body{
+     background-color: red;
+    
+}
+  
+.w-XSmall-100{
+    width:100% ;
+}
+.w-XSmall-75{
+    width: 75%;
+}
+.w-XSmall-50{
+    width: 50%;
+}
+.w-XSmall-33{
+    width: 33.3333%;
+}
+.w-XSmall-25{
+    width: 25%;
+}
+.d-XSmall-none{
+display: none;
+}
+.d-XSmall-block{
+display: block;
+}
+}
+
+
+/* Small screens */ 
+
+@media screen and (min-width:640px) and (max-width:768px){
+
+body{
+ background-color: blue;
+
+}    
+  
+.w-Small-100{
+    width:100% ;
+}
+.w-Small-75{
+    width: 75%;
+}
+.w-Small-50{
+    width: 50%;
+}
+.w-Small-33{
+    width: 33.3333%;
+}
+.w-Small-25{
+    width: 25%;
+}
+.d-Small-none{
+display: none;
+}
+.d-Small-block{
+display: block;
+}
+}
+.d-Small-flex{
+    display: flex;
+    
+}
+
+/* Medium screens */    
+
+@media screen and (min-width:768px) {
+    body{
+         background-color: green;
+         
+    }
+  
+.w-Medium-100{
+    width:100% ;
+}
+.w-Medium-75{
+    width: 75%;
+}
+.w-Medium-50{
+    width: 50%;
+}
+.w-Medium-33{
+    width: 33.3333%;
+}
+.w-Medium-25{
+    width: 25%;
+}
+.d-Medium-none{
+display: none;
+}
+.d-Medium-block{
+display: block;
+}
+}
+.d-Medium-flex{
+    display: flex;
+    
+}
+/* Large screens */ 
+
+@media screen and (min-width:1024px) {
+    body{
+         background-color: yellow;
+    }
+
+.w-Large-100{
+    width:100% ;
+}
+.w-Large-75{
+    width: 75%;
+}
+.w-Large-50{
+    width: 50%;
+}
+.w-Large-33{
+    width: 33.3333%;
+}
+.w-Large-25{
+    width: 25%;
+}
+.d-Large-none{
+display: none;
+}
+.d-Large-block{
+display: block;
+}
+.d-Large-flex{
+    display: flex;
+    
+}
+
+}
+/* XLarge screens */ 
+@media screen and (min-width:1280px) {
+    body{
+         background-color: aquamarine;
+
+    }
+
+.w-XLarge-100{
+    width:100% ;
+}
+.w-XLarge-75{
+    width: 75%;
+}
+.w-XLarge-50{
+    width: 50%;
+}
+.w-XLarge-33{
+    width: 33.3333%;
+}
+.w-XLarge-25{
+    width: 25%;
+}
+.d-XLarge-none{
+display: none;
+}
+.d-XLarge-block{
+display: block;
+}
+.d-XLarge-flex{
+    display: flex;
+    
+}
+  
+
+}
+
+/* XXLarge screens */ 
+@media screen and (min-width:1536px){
+    
+    body{
+         background-color: purple;
+    }
+
+.w-XXLarge-100{
+    width:100% ;
+}
+.w-XXLarge-75{
+    width: 75%;
+}
+.w-XXLarge-50{
+    width: 50%;
+}
+.w-XXLarge-33{
+    width: 33.3333%;
+}
+.w-XXLarge-25{
+    width: 25%;
+}
+.d-XXLarge-none{
+display: none;
+}
+.d-XXLarge-block{
+display: block;
+}
+.d-XXLarge-flex{
+    display: flex;
+    
+}
+}
+
+
+
+/************************************************     end breakpoints  section     ***********************************************/
+
